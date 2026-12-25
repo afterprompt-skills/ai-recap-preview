@@ -4,7 +4,7 @@ Turn a year of conversations into 11 interactive story cards. See your busiest d
 
 ## Get started
 
-Download [ai-recap.zip](https://github.com/afterprompt-skills/ai-recap-preview/raw/refs/heads/main/ai-recap.zip) and add it as a custom skill in Claude. Enable the skill, then ask
+Download [ai-recap.zip](https://github.com/afterprompt-skills/ai-recap/raw/refs/heads/main/ai-recap.zip) and add it as a custom skill in Claude. Enable the skill, then ask
 
 > Make my AI Recap for this year using the chats you can access.
 
