@@ -1,0 +1,134 @@
+{
+  "name": "Sam",
+  "year": 2026,
+  "scope": "Sample recap · All figures are fictional",
+  "frequency": "3.5 messages a day on average",
+  "total": 1284,
+  "busy": "Mar 4 · 47",
+  "hour": "23:00",
+  "topics": [
+    "Polishing work emails",
+    "What's for dinner?",
+    "Help me text back",
+    "Excel formulas",
+    "Weekend trips"
+  ],
+  "short": "Work emails",
+  "quiz": [
+    [
+      "My top topic\nin January?",
+      [
+        "Meal prep",
+        "Translation",
+        "Excel formulas"
+      ],
+      1
+    ],
+    [
+      "Which line did I\nrepeat the most?",
+      [
+        "Shorter",
+        "Try again",
+        "Thanks"
+      ],
+      0
+    ],
+    [
+      "When was my\ntrip planning era?",
+      [
+        "Jan–Mar",
+        "Apr–Jun",
+        "Jul–Sep"
+      ],
+      2
+    ]
+  ],
+  "eras": [
+    [
+      "Translation era",
+      "January was all about translation."
+    ],
+    [
+      "Inbox era",
+      "Warm it up. Keep it professional."
+    ],
+    [
+      "Trip planning era",
+      "Two nights on the coast."
+    ],
+    [
+      "Advice era",
+      "Talk me out of texting my ex."
+    ]
+  ],
+  "phrases": [
+    [
+      "Shorter",
+      87
+    ],
+    [
+      "Not that",
+      41
+    ],
+    [
+      "More natural",
+      33
+    ],
+    [
+      "Try again",
+      29
+    ],
+    [
+      "Thanks",
+      22
+    ]
+  ],
+  "remark": "Even your edits got shorter.",
+  "nightHeading": "My late-night\nquestion",
+  "clock": "02:37",
+  "question": "Give me three reasons not to text my ex.",
+  "answer": "1. It's almost 3 a.m.\n2. You might feel different tomorrow.\n3. Get some water first.",
+  "note": "That draft could wait until morning.",
+  "period": "Jan 1 – Dec 31, 2026",
+  "receipt": [
+    [
+      "Emails and reports",
+      41
+    ],
+    [
+      "Spreadsheets",
+      28
+    ],
+    [
+      "Meals and trips",
+      19
+    ],
+    [
+      "One more rewrite",
+      -9
+    ],
+    [
+      "Late-night chats",
+      -6
+    ]
+  ],
+  "equiv": "About three days back",
+  "typesplit": "Midnight\nThinker",
+  "keyword": "After hours",
+  "description": "Emails by day. Big questions after dark.",
+  "pair": "The Planner · The Editor",
+  "tasks": [
+    [
+      "Plan my\nMonday",
+      "Pick my top three priorities."
+    ],
+    [
+      "Check my\nbudget",
+      "Spot recurring expenses."
+    ],
+    [
+      "Start my\nemails",
+      "Draft a reply in my voice."
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+*.html
+!assets/story.html
+*.json
+!assets/example.json
+*.zip
+!ai-recap.zip
+*.jsonl
+*.env
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Recap"
+  short_description: "Turn your year of AI chats into 11 interactive cards"
+  default_prompt: "Use $ai-recap to make an interactive year in review from my available chats."
