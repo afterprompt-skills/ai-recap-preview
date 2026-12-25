@@ -10,6 +10,12 @@ Download [ai-recap.zip](https://github.com/afterprompt-skills/ai-recap/raw/refs/
 
 Open the resulting HTML in a browser. Tap either side, swipe or use the arrow keys. Select **All cards** to jump to a story. Scratch the quiz panels or focus one and press Enter.
 
+## Personalize your story
+
+Each card shows a character icon, **My Story** and the time since the recap was generated. The label starts at **Just now** and changes to minutes, hours and days. No photo is required.
+
+Tap the icon to choose a JPEG, PNG or WebP from your device. The photo appears on all cards in this view only. It stays in your browser and resets when you reload the file. Tap Play to resume if paused.
+
 ## Try the sample locally
 
 With Python 3.9 or newer, run this command from the repository root.
@@ -28,6 +34,6 @@ Both Python scripts use the standard library and run locally. If you give a chat
 
 ## License
 
-The skill and story template are available under the [MIT License](./LICENSE). You may remove the small “Made with Afterprompt” credit from the summary card. Keep the license notices when redistributing the software or substantial portions of it.
+The skill and story template are available under the [MIT License](./LICENSE). You may remove the small “Made with Afterprompt” credit from the cards. Keep the license notices when redistributing the software or substantial portions of it.
 
 The bundled fonts retain their own [SIL Open Font Licenses](./assets).

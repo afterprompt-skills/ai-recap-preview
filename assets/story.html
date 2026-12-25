@@ -41,13 +41,8 @@
     opacity:0;pointer-events:none;transition:opacity .3s;overflow:hidden;color:#111}
   .card.on{opacity:1;pointer-events:auto}
   .card > *{position:relative;z-index:2}
-  .head{position:absolute!important;top:20px;left:14px;right:14px;display:flex;align-items:center;justify-content:space-between;z-index:5}
-  .logo{display:flex;align-items:center;gap:5px;font-family:Archivo;font-stretch:80%;font-weight:800;font-size:16px;letter-spacing:-.02em}
-  .logo i{width:22px;height:15px;border-radius:4px;background:var(--p);display:grid;place-items:center}
-  .logo i:after{content:"";border-left:6px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent;margin-left:2px}
   .head .x{font-size:18px;font-weight:300}
   .card.dk{color:#fff}
-  .dk .logo i{background:#fff}.dk .logo i:after{border-left-color:var(--red)}
 
   .dots{background-image:radial-gradient(circle,rgba(255,255,255,.75) 1.1px,transparent 1.5px);background-size:6px 6px}
   .bg-sky{background:radial-gradient(circle,rgba(255,255,255,.7) 1.1px,transparent 1.5px) 0 0/6px 6px,
@@ -188,7 +183,6 @@
   .k3 .bc{background:repeating-linear-gradient(90deg,#8B5CF6 0 2px,transparent 2px 4px)} .k3 .no{color:#7C3AED}
 
   .sum{width:100%;background:#fff;color:#111;border-radius:4px;padding:12px 16px 14px;margin-top:14px;text-align:left;box-shadow:0 12px 30px rgba(0,0,0,.25);position:relative}
-  .sum .watermark{position:absolute;right:16px;bottom:2px;font:500 8px/10px Pretendard,sans-serif;letter-spacing:.02em;color:rgba(17,17,17,.13);pointer-events:none}
   .sum .mo{position:absolute;right:4px;top:20px;width:110px;height:100px}
   .sum .tn{font-family:'Black Han Sans',sans-serif;font-weight:400;letter-spacing:0;font-size:28px;line-height:1.15;margin-top:8px}
   .sum .g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
@@ -328,6 +322,39 @@ dialog button{background:#111;color:white;border:none;border-radius:30px;font:in
 .sum .tn{max-width:165px;overflow-wrap:anywhere}
 .sum .g b,.arts .a span,.feat q,.band,.tname{overflow-wrap:anywhere}
 .feat q{font-size:39px}
+
+  .head{position:absolute!important;display:flex;align-items:center;z-index:5;top:19px;left:13px;right:10px;height:38px;gap:9px;text-align:left;justify-content:flex-start;line-height:1;color:inherit}
+  .story-photo{flex:none;display:grid;place-items:center;width:35px;height:35px;padding:1.6px;background:conic-gradient(from 215deg,#ffba3c,#ff2857,#ae49fc,#ff4165,#ffd45d);border-radius:50%;box-shadow:0 1px 3px #0002}
+  .story-photo img{box-sizing:border-box;display:block;width:32px;height:32px;border:1.4px solid white;object-fit:cover;border-radius:50%;background:#8157ec}
+  .story-who{display:flex;align-items:center;flex:1;min-width:0;white-space:nowrap}
+  .story-author{display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:800;letter-spacing:-.025em}
+  .story-author time{font-weight:500;opacity:.85;font-size:12px;letter-spacing:-.015em}
+  .dk .story-who{text-shadow:0 1px 4px #0004}
+  .head button:not(.story-photo){display:grid;place-items:center;background:none;appearance:none;border:0;padding:0;font:inherit;color:inherit;width:32px;height:36px;cursor:pointer}
+  .head button+button{margin-left:-7px}
+  .head button svg{pointer-events:none}
+  .head button:focus-visible{outline:2px solid currentColor;border-radius:7px}
+  .story-pause .play-icon,.paused .story-pause .pause-icon{display:none}
+  .paused .story-pause .play-icon{display:block}
+  .mini .head button{pointer-events:none}
+  .mini .story-pause{display:none}
+  .card .watermark{position:absolute!important;right:19px;bottom:9px;font:500 8px/10px Pretendard,sans-serif;letter-spacing:.025em;color:rgba(17,17,17,.14);pointer-events:none;white-space:nowrap}
+  .card.dk .watermark{color:rgba(255,255,255,.23)}
+  .card .sum .watermark{right:16px;bottom:2px;color:rgba(17,17,17,.15)}
+  #phone .hit{top:58px}
+  #phone .card:not(.on) .head button{pointer-events:none}
+  #phone .bars i{border-radius:2px;height:2.5px}
+  .mini .story-author time{opacity:.9}
+
+  #deck .story-photo{cursor:pointer;appearance:none;border:none;overflow:hidden}
+  #deck .story-photo:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+  .story-photo{border:0;cursor:pointer}
+  .story-photo:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+  .story-author strong{font-weight:750}
+  #phone .card.on .head button{pointer-events:auto}
+  .mini .head button{pointer-events:none}
+  .card[data-quiz]>.watermark{bottom:32px}
 </style>
 </head>
 <body>
@@ -527,7 +554,6 @@ dialog button{background:#111;color:white;border:none;border-radius:30px;font:in
             <div><small>Top phrase</small><b>{{q0}}</b></div>
           </div>
           <div class="barcode" style="margin-top:14px;height:14px"></div>
-          <span class="watermark">Made with Afterprompt</span>
         </div>
         <div class="cta pop d2" role="button" tabindex="0">Make my own recap</div>
         <div class="toys sm in d3" style="margin-top:18px"><span class="t2">{{yr0}}</span><span class="t0">{{yr1}}</span><span class="tb"><span>{{yr2}}</span></span><span class="t6">{{yr3}}</span></div>
@@ -545,17 +571,32 @@ dialog button{background:#111;color:white;border:none;border-radius:30px;font:in
 <script>
 const deck=document.getElementById('deck');
 const cards=[...deck.querySelectorAll('.card')];
-cards.forEach(c=>{
+const storyCreated={{createdAt}};
+const storyPhoto='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB4Mj0iLjciIHkxPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzliZGNmZiIvPjxzdG9wIHN0b3AtY29sb3I9IiM0MDViZmYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSI0OCIgZmlsbD0idXJsKCNhKSIvPjxwYXRoIGZpbGw9IiNmZmRkNTIiIHN0cm9rZT0iIzIwMjI1MCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMjYgMzRsLTQtMTkgMTUgOSAxMS0xNyAxMSAxNyAxNS05LTUgMTlaIi8+PHBhdGggZmlsbD0iI2ZmZmNmMyIgc3Ryb2tlPSIjMjAyMjUwIiBzdHJva2Utd2lkdGg9IjMiIGQ9Ik0xNSA2MVExMiAzMCA0NyAyOFE4MSAyNiA4MiA1N1E4NCA4NCA0OSA4NFExNiA4NCAxNSA2MVoiLz48ZyBmaWxsPSIjMTQxNjMyIj48ZWxsaXBzZSBjeD0iMzUiIGN5PSI1MyIgcng9IjQiIHJ5PSI3Ii8+PGVsbGlwc2UgY3g9IjYxIiBjeT0iNTMiIHJ4PSI0IiByeT0iNyIvPjwvZz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiMxNzE1MzgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNDAgNjRxNyA4IDE2IDAiLz48ZyBmaWxsPSIjZmY3ZjliIj48ZWxsaXBzZSBjeD0iMjUiIGN5PSI2MyIgcng9IjYiIHJ5PSI0Ii8+PGVsbGlwc2UgY3g9IjcyIiBjeT0iNjMiIHJ4PSI2IiByeT0iNCIvPjwvZz48L3N2Zz4=';
+function updateStoryAge(){
+  const minutes=Math.max(0,Math.floor((Date.now()-storyCreated)/60000));
+  const age=minutes<1?'Just now':minutes<60?minutes+'m':minutes<1440?Math.floor(minutes/60)+'h':Math.floor(minutes/1440)+'d';
+  document.querySelectorAll('.story-author time').forEach(el=>{el.textContent=age});
+}
+cards.forEach((c,n)=>{
   const h=document.createElement('div');h.className='head';
-  h.innerHTML='<div class="logo"><i></i>AI Recap</div><div class="x">✕</div>';
+  h.innerHTML='<button class="story-photo" type="button" aria-label="Choose a photo for this view" title="Choose a photo for this view"><img alt="" src="'+storyPhoto+'"></button><div class="story-who"><div class="story-author"><strong>My Story</strong><time></time></div></div><button class="story-pause" type="button" aria-label="Pause slideshow"><svg class="pause-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="1" width="3" height="14" rx=".75"/><rect x="10" y="1" width="3" height="14" rx=".75"/></svg><svg class="play-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1L15 8L3 15Z"/></svg></button><button class="x" type="button" aria-label="All cards"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m4 4 16 16M20 4 4 20"/></svg></button>';
+  h.querySelector('time').dateTime=new Date(storyCreated).toISOString();
+  if(c.dataset.quiz||n===cards.length-1)h.querySelector('.story-pause').remove();
   c.prepend(h);
+  const mark=document.createElement('span');
+  mark.className='watermark';
+  mark.textContent='Made with Afterprompt';
+  (c.querySelector('.sum')||c).appendChild(mark);
 });
+updateStoryAge();
+setInterval(updateStoryAge,30000);
 const phone=document.getElementById('phone');
 const bars=document.getElementById('bars');
 cards.forEach(()=>{const i=document.createElement('i');i.appendChild(document.createElement('b'));bars.appendChild(i)});
-let cur=0,timer,paused=false;
+let cur=0,timer,paused=false,remaining=4000,startedAt=0;
 function show(n){
-  cur=(n+cards.length)%cards.length;
+  cur=(n+cards.length)%cards.length;remaining=4000;
   cards.forEach((c,i)=>{c.classList.toggle('on',i===cur);c.inert=i!==cur});
   phone.classList.toggle('dark',cards[cur].classList.contains('dk'));
   const isQ=!!cards[cur].dataset.quiz;phone.classList.toggle('quiz',isQ);
@@ -622,7 +663,7 @@ cards.forEach((c,i)=>{
   m.appendChild(s);
   const l=document.createElement('label');l.textContent=(i+1)+'. '+c.dataset.n;m.appendChild(l);
   m.onclick=()=>{if(c.dataset.quiz){qi=0;initQuiz()}setView('play');show(i)};
-  grid.appendChild(m);
+  cl.querySelectorAll('.head button').forEach(btn=>btn.tabIndex=-1);grid.appendChild(m);
 });
 
 grid.querySelectorAll('canvas').forEach(cv=>foil(cv,false));
@@ -641,20 +682,37 @@ function step(n){
   show(dest);
 }
 const pause=document.getElementById('pause'),how=document.getElementById('how');
+function holdStory(){
+  if(timer){remaining=Math.max(0,remaining-performance.now()+startedAt);clearTimeout(timer);timer=0}
+}
 function schedule(){
-  clearTimeout(timer);
-  if(!paused&&!cards[cur].dataset.quiz&&cur!==cards.length-1&&!document.hidden&&grid.style.display!=='grid')
-    timer=setTimeout(()=>step(1),4000);
+  clearTimeout(timer);timer=0;
+  const running=!paused&&!document.hidden&&grid.style.display!=='grid';
+  phone.classList.toggle('paused',!running);
+  if(running&&!cards[cur].dataset.quiz&&cur!==cards.length-1){
+    startedAt=performance.now();
+    timer=setTimeout(()=>step(1),remaining);
+  }
 }
 pause.onclick=()=>{
-  paused=!paused;phone.classList.toggle('paused',paused);
-  pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'Play slideshow':'Pause slideshow');
+  holdStory();paused=!paused;
+  pause.textContent=paused?'▶':'Ⅱ';
+  for(const btn of [pause,...deck.querySelectorAll('.story-pause')]){
+    btn.setAttribute('aria-label',paused?'Play slideshow':'Pause slideshow');
+  }
   schedule();
 };
-document.addEventListener('visibilitychange',schedule);
+document.addEventListener('visibilitychange',()=>{holdStory();updateStoryAge();schedule()});
 for(const id of ['prev','next','b-prev','b-next'])document.getElementById(id).onclick=()=>step(id.endsWith('prev')?-1:1);
 phone.addEventListener('click',e=>{
   if(e.target.closest('.x')){setView('grid');return}
+  if(e.target.closest('.story-photo')){
+    if(!paused&&!cards[cur].dataset.quiz&&cur!==cards.length-1)pause.click();
+    picker.click();
+    return;
+  }
+  if(e.target.closest('.story-pause')){pause.click();return}
+  if(e.target.closest('.head'))return;
   if(e.target.closest('.cta')){how.showModal();return}
   if(!e.target.closest('[data-quiz]')||e.target.closest('.scr'))return;
   const go=e.target.closest('[data-go]'),b=phone.getBoundingClientRect();
@@ -665,7 +723,7 @@ phone.style.touchAction='pan-y';
 phone.addEventListener('pointerdown',e=>{
   if(!e.isPrimary)return;
   suppressClick=false;
-  swipe=e.target.closest('.scr,.cta,.x,.qnav')?null:[e.clientX,e.clientY];
+  swipe=e.target.closest('.scr,.cta,.head,.qnav')?null:[e.clientX,e.clientY];
 });
 phone.addEventListener('pointercancel',()=>swipe=null);
 phone.addEventListener('pointerup',e=>{
@@ -678,6 +736,26 @@ phone.addEventListener('pointerup',e=>{
 phone.addEventListener('click',e=>{
   if(suppressClick&&e.detail){suppressClick=false;e.stopImmediatePropagation();e.preventDefault()}
 },true);
+const picker=document.createElement('input');
+picker.type='file';
+picker.accept='image/jpeg,image/png,image/webp';
+picker.hidden=true;
+document.body.appendChild(picker);
+let currentPhoto='',selection=0;
+picker.addEventListener('change',async()=>{
+  const file=picker.files[0];
+  picker.value='';
+  if(!file||!['image/jpeg','image/png','image/webp'].includes(file.type))return;
+  const ticket=++selection;
+  const url=URL.createObjectURL(file);
+  const photo=new Image();
+  photo.src=url;
+  try{await photo.decode()}catch{URL.revokeObjectURL(url);return}
+  if(ticket!==selection){URL.revokeObjectURL(url);return}
+  document.querySelectorAll('.story-photo img').forEach(img=>img.src=url);
+  if(currentPhoto)URL.revokeObjectURL(currentPhoto);
+  currentPhoto=url;
+});
 const cta=deck.querySelector('.cta');
 cta.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();how.showModal()}};
 document.addEventListener('keydown',e=>{

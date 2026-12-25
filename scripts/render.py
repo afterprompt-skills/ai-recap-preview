@@ -2,6 +2,7 @@ import argparse
 import base64
 import html
 import json
+import time
 import re
 from pathlib import Path
 
@@ -100,6 +101,7 @@ def render(d):
         check(max(map(len,task.split('\n')))<=12,'task line length')
         fields['tip'+str(i)] = string(tip,'tip',40,2)
     data = {k:html.escape(v,quote=False).replace('\n','<br>') for k,v in fields.items()}
+    data['createdAt'] = str(time.time_ns() // 1_000_000)
     data['quizJson'] = json.dumps(qs,ensure_ascii=True).replace('<',r'\u003c').replace('>',r'\u003e').replace('&',r'\u0026')
     data['fonts'] = fonts()
     notices = [ASSETS.parent / 'LICENSE', *sorted(ASSETS.glob('*-OFL.txt'))]
